@@ -1,0 +1,2843 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meddig élhetsz? – Bluebearry Creative Studio</title>
+<!-- Facebook Open Graph megosztási kártya (Cseréld ki a SAJAT-LINKED részt a valódi HTTPS címedre!) -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="hu_HU">
+<meta property="og:site_name" content="Bluebearry Creative Studio">
+<meta property="og:title" content="Meddig élhetsz? – Bluebearry Creative Studio">
+<meta property="og:description" content="Töltsd ki a 21 kérdéses statisztikai élettartam-becslőt, és hasonlítsd össze a saját eredményedet a magyar országos átlaggal!">
+<meta property="og:url" content="https://balumaci2024.github.io/meddig-elhetsz/">
+<meta property="og:image" content="https://balumaci2024.github.io/meddig-elhetsz/og-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<style>
+  :root {
+    --bg: #050b16;
+    --bg-elev: #0a1324;
+    --card: #0e1a30;
+    --card-hover: #13223e;
+    --border: #1b3158;
+    --border-soft: rgba(56, 189, 248, 0.16);
+    --text: #f1f5f9;
+    --text-muted: #94a3b8;
+    --text-dim: #64748b;
+
+    /* Bluebearry Signature Palette (ZERO pink) */
+    --bb-cyan: #00d8ff;
+    --bb-sky: #0ea5e9;
+    --bb-blue: #1d63ff;
+    --bb-deep: #1e40af;
+    --bb-grad: linear-gradient(135deg, #00e0ff 0%, #0ea5e9 48%, #1d5cff 100%);
+    --bb-glow: 0 0 28px rgba(14, 165, 233, 0.28);
+
+    /* Semantic (non-pink) */
+    --good: #10b981;
+    --good-bg: rgba(16, 185, 129, 0.12);
+    --warn: #f59e0b;
+    --warn-bg: rgba(245, 158, 11, 0.12);
+    --risk: #f97316;
+    --risk-bg: rgba(249, 115, 22, 0.14);
+    --danger: #ef4444;
+    --danger-bg: rgba(239, 68, 68, 0.14);
+
+    --radius: 20px;
+    --radius-sm: 12px;
+    --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  /* Alap másolásvédelem */
+  body { -webkit-user-select: none; -moz-user-select: none; user-select: none; -webkit-touch-callout: none; }
+  input, textarea { -webkit-user-select: text; -moz-user-select: text; user-select: text; }
+
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: var(--font);
+    background-color: var(--bg);
+    background-image:
+      radial-gradient(ellipse 80% 50% at 50% -10%, rgba(0, 216, 255, 0.12), transparent 65%),
+      radial-gradient(ellipse 60% 45% at 100% 30%, rgba(29, 99, 255, 0.10), transparent 60%),
+      radial-gradient(ellipse 50% 40% at 0% 85%, rgba(14, 165, 233, 0.08), transparent 60%);
+    background-attachment: fixed;
+    color: var(--text);
+    line-height: 1.55;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* Sticky Top Navigation & Progress */
+  .top-bar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(5, 11, 22, 0.88);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--border);
+  }
+  .top-bar-inner {
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .brand-mini {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--text);
+  }
+  .brand-mini img {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    box-shadow: 0 4px 14px rgba(0, 216, 255, 0.25);
+  }
+  .brand-mini-text {
+    font-weight: 800;
+    font-size: 0.95rem;
+    letter-spacing: 0.06em;
+    background: var(--bb-grad);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .nav-tabs {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--bg-elev);
+    padding: 5px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+  }
+  .nav-tab {
+    border: none;
+    background: transparent;
+    color: var(--text-muted);
+    font-family: var(--font);
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 9px 18px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+  }
+  .nav-tab:hover { color: var(--text); }
+  .nav-tab.active {
+    background: var(--bb-grad);
+    color: #031024;
+    font-weight: 700;
+    box-shadow: 0 4px 16px rgba(14, 165, 233, 0.35);
+  }
+
+  .progress-pill {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--bb-cyan);
+    background: rgba(0, 216, 255, 0.09);
+    border: 1px solid rgba(0, 216, 255, 0.25);
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-family: var(--mono);
+  }
+  .progress-track {
+    width: 100%;
+    height: 3px;
+    background: rgba(255,255,255,0.06);
+  }
+  .progress-fill {
+    height: 100%;
+    width: 4.8%;
+    background: var(--bb-grad);
+    transition: width 0.35s ease;
+  }
+
+  /* Main Container */
+  .container {
+    max-width: 1160px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px 20px 56px;
+    flex: 1;
+  }
+
+  /* Centered Hero Header */
+  .hero-header {
+    text-align: center;
+    margin: 4px auto 24px;
+    max-width: 760px;
+  }
+  .hero-logo {
+    width: 82px;
+    height: 82px;
+    border-radius: 22px;
+    margin: 0 auto 18px;
+    display: block;
+    box-shadow: 0 12px 34px rgba(0, 216, 255, 0.28);
+  }
+  .hero-badge {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--bb-cyan);
+    background: rgba(0, 216, 255, 0.10);
+    border: 1px solid rgba(0, 216, 255, 0.28);
+    padding: 6px 16px;
+    border-radius: 999px;
+    margin-bottom: 14px;
+  }
+  .hero-title {
+    font-size: clamp(2.4rem, 5.5vw, 3.8rem);
+    font-weight: 900;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+    background: var(--bb-grad);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 14px;
+  }
+  .hero-subtitle {
+    color: var(--text-muted);
+    font-size: 1.05rem;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  /* Error Banner */
+  .error-banner {
+    display: none;
+    background: rgba(239, 68, 68, 0.12);
+    border: 1px solid rgba(239, 68, 68, 0.45);
+    color: #fecaca;
+    padding: 16px 20px;
+    border-radius: var(--radius-sm);
+    margin-bottom: 28px;
+    font-size: 0.95rem;
+    font-weight: 500;
+  }
+  .error-banner.show { display: block; }
+
+  /* Spacious Responsive Questions Grid */
+  .questions-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+  }
+  .q-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 28px;
+    transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .q-card:hover {
+    border-color: rgba(0, 216, 255, 0.42);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.28);
+  }
+  .q-card.missing {
+    border-color: var(--danger);
+    box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.3);
+  }
+  .q-card.span-2 {
+    grid-column: span 2;
+  }
+  .q-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 14px;
+    margin-bottom: 20px;
+  }
+  .q-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 30px;
+    height: 30px;
+    padding: 0 8px;
+    border-radius: 9px;
+    font-size: 0.8rem;
+    font-weight: 800;
+    color: var(--bb-cyan);
+    background: rgba(0, 216, 255, 0.12);
+    border: 1px solid rgba(0, 216, 255, 0.28);
+    font-family: var(--mono);
+  }
+  .q-title-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 6px;
+  }
+  .q-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #fff;
+  }
+  .q-sub {
+    font-size: 0.88rem;
+    color: var(--text-muted);
+  }
+  .q-check {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255,255,255,0.05);
+    color: var(--text-dim);
+    font-size: 0.8rem;
+    font-weight: 800;
+    transition: all 0.2s;
+  }
+  .q-check.done {
+    background: rgba(16, 185, 129, 0.18);
+    color: var(--good);
+    border: 1px solid rgba(16, 185, 129, 0.4);
+  }
+
+  /* Choice Buttons */
+  .choices-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .choice-btn {
+    text-align: left;
+    padding: 15px 16px;
+    border-radius: 14px;
+    border: 1px solid var(--border);
+    background: rgba(5, 11, 22, 0.55);
+    color: var(--text);
+    cursor: pointer;
+    font-family: var(--font);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    transition: all 0.18s ease;
+  }
+  .choice-btn:hover {
+    background: var(--card-hover);
+    border-color: rgba(56, 189, 248, 0.45);
+  }
+  .choice-btn.selected {
+    background: rgba(14, 165, 233, 0.16);
+    border-color: var(--bb-cyan);
+    box-shadow: 0 0 0 1px rgba(0, 216, 255, 0.35), 0 6px 18px rgba(0, 216, 255, 0.12);
+  }
+  .choice-label {
+    font-size: 0.94rem;
+    font-weight: 600;
+    color: #f8fafc;
+  }
+  .choice-sub {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    margin-top: 3px;
+  }
+  .radio-ring {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    border: 2px solid #475569;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .choice-btn.selected .radio-ring {
+    border-color: var(--bb-cyan);
+  }
+  .radio-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--bb-cyan);
+    transform: scale(0);
+    transition: transform 0.18s ease;
+  }
+  .choice-btn.selected .radio-dot {
+    transform: scale(1);
+  }
+
+  /* Age Slider Box */
+  .age-box {
+    background: rgba(5, 11, 22, 0.6);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 20px;
+  }
+  .age-controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+  }
+  .age-step {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    background: var(--card-hover);
+    color: #fff;
+    font-size: 1.4rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .age-step:hover {
+    border-color: var(--bb-cyan);
+    color: var(--bb-cyan);
+  }
+  .age-readout {
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+  }
+  .age-input {
+    width: 78px;
+    text-align: center;
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: var(--bb-cyan);
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid var(--border);
+    outline: none;
+    font-family: var(--mono);
+  }
+  .age-input:focus { border-bottom-color: var(--bb-cyan); }
+
+  /* Bluebearry Blue Range Slider */
+  input[type="range"] {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    background: transparent;
+    cursor: pointer;
+  }
+  input[type="range"]::-webkit-slider-runnable-track {
+    height: 8px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #1d5cff, #00d8ff);
+  }
+  input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: #ffffff;
+    border: 3px solid var(--bb-sky);
+    margin-top: -7px;
+    box-shadow: 0 0 14px rgba(0, 216, 255, 0.7);
+    transition: transform 0.15s;
+  }
+  input[type="range"]::-webkit-slider-thumb:hover { transform: scale(1.15); }
+
+  .range-labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.76rem;
+    color: var(--text-dim);
+    margin-top: 8px;
+    font-family: var(--mono);
+  }
+
+  /* Embedded BMI Mini-Calculator */
+  .bmi-helper {
+    margin-top: 16px;
+    padding: 18px;
+    border-radius: 14px;
+    background: rgba(14, 165, 233, 0.07);
+    border: 1px dashed rgba(0, 216, 255, 0.35);
+  }
+  .bmi-helper-title {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--bb-cyan);
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .bmi-inputs {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    gap: 12px;
+    align-items: end;
+  }
+  .bmi-field label {
+    display: block;
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    margin-bottom: 5px;
+  }
+  .bmi-field input {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: #fff;
+    font-size: 0.95rem;
+    font-family: var(--mono);
+    outline: none;
+  }
+  .bmi-field input:focus { border-color: var(--bb-cyan); }
+  .btn-mini {
+    padding: 10px 16px;
+    border-radius: 10px;
+    border: none;
+    background: var(--bb-grad);
+    color: #031024;
+    font-weight: 700;
+    font-size: 0.88rem;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .bmi-result {
+    margin-top: 12px;
+    font-size: 0.88rem;
+    color: #e0f2fe;
+    display: none;
+  }
+  .bmi-result.show { display: block; }
+  .bmi-warning {
+    margin-top: 10px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    background: var(--warn-bg);
+    border: 1px solid rgba(245, 158, 11, 0.4);
+    color: #fde68a;
+    font-size: 0.84rem;
+    display: none;
+  }
+  .bmi-warning.show { display: block; }
+
+  /* Primary Submit Button */
+  .submit-wrap {
+    margin-top: 38px;
+    text-align: center;
+  }
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 18px 42px;
+    border-radius: 16px;
+    border: none;
+    background: var(--bb-grad);
+    color: #031024;
+    font-family: var(--font);
+    font-size: 1.08rem;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 12px 32px rgba(14, 165, 233, 0.35);
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+  }
+  .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 16px 38px rgba(0, 216, 255, 0.45);
+  }
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 22px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--text);
+    font-family: var(--font);
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.18s;
+  }
+  .btn-secondary:hover {
+    border-color: var(--bb-cyan);
+    background: var(--card-hover);
+  }
+
+  /* Views Toggle */
+  .view-section { display: none; }
+  .view-section.active { display: block; animation: fadeUp 0.35s ease; }
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ================= DASHBOARD / COMPARISON VIEW ================= */
+  .notice-pill {
+    background: rgba(14, 165, 233, 0.10);
+    border: 1px solid rgba(0, 216, 255, 0.3);
+    border-radius: 14px;
+    padding: 14px 18px;
+    margin-bottom: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+    font-size: 0.92rem;
+    color: #bae6fd;
+  }
+
+  /* Quick Control Strip */
+  .control-strip {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px 24px;
+    margin-bottom: 24px;
+    display: grid;
+    grid-template-columns: 1.5fr auto auto;
+    gap: 20px;
+    align-items: center;
+  }
+  .ctrl-label {
+    font-size: 0.76rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+    font-weight: 700;
+    display: flex;
+    justify-content: space-between;
+  }
+  .ctrl-label strong { color: var(--bb-cyan); font-family: var(--mono); font-size: 0.95rem; }
+  .seg-toggle {
+    display: inline-flex;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 4px;
+  }
+  .seg-btn {
+    border: none;
+    background: transparent;
+    color: var(--text-muted);
+    padding: 8px 18px;
+    border-radius: 9px;
+    font-weight: 700;
+    font-size: 0.88rem;
+    cursor: pointer;
+    transition: all 0.18s;
+  }
+  .seg-btn.active {
+    background: var(--bb-grad);
+    color: #031024;
+  }
+  .action-btns {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  /* Hero Two-Column Comparison Card */
+  .hero-dash-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 28px;
+    margin-bottom: 24px;
+    display: grid;
+    grid-template-columns: 1fr 1.25fr;
+    gap: 32px;
+    align-items: center;
+  }
+  .carousel-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 220px;
+    padding-right: 16px;
+    border-right: 1px solid var(--border);
+  }
+  .carousel-kicker {
+    font-size: 0.76rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--bb-cyan);
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+  .carousel-big {
+    font-size: clamp(3rem, 6vw, 4.4rem);
+    font-weight: 900;
+    line-height: 1;
+    font-family: var(--mono);
+    background: var(--bb-grad);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 10px;
+  }
+  .carousel-desc {
+    font-size: 0.94rem;
+    color: var(--text-muted);
+    margin-bottom: 18px;
+  }
+  .carousel-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: auto;
+  }
+  .car-arrow {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1px solid var(--border);
+    background: var(--bg-elev);
+    color: var(--text);
+    cursor: pointer;
+    font-size: 1rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .car-arrow:hover { border-color: var(--bb-cyan); color: var(--bb-cyan); }
+  .car-dots { display: flex; gap: 8px; }
+  .car-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--border);
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .car-dot.active { background: var(--bb-cyan); width: 22px; border-radius: 99px; }
+
+  /* Top 5 Horizontal Bars in Hero */
+  .top5-title {
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--text-muted);
+    font-weight: 700;
+    margin-bottom: 16px;
+  }
+  .top5-row {
+    margin-bottom: 14px;
+  }
+  .top5-row:last-child { margin-bottom: 0; }
+  .top5-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.88rem;
+    margin-bottom: 6px;
+    gap: 8px;
+  }
+  .top5-name {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+  }
+  .dot-sq {
+    width: 10px;
+    height: 10px;
+    border-radius: 3px;
+    flex-shrink: 0;
+  }
+  .top5-vals {
+    font-family: var(--mono);
+    font-size: 0.84rem;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .badge-delta {
+    font-size: 0.74rem;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 6px;
+  }
+  .badge-good { background: var(--good-bg); color: var(--good); }
+  .badge-risk { background: var(--risk-bg); color: var(--risk); }
+  .badge-blue { background: rgba(14, 165, 233, 0.16); color: var(--bb-cyan); }
+  .thin-track {
+    width: 100%;
+    height: 7px;
+    border-radius: 999px;
+    background: rgba(255,255,255,0.06);
+    overflow: hidden;
+  }
+  .thin-fill {
+    height: 100%;
+    border-radius: 999px;
+    transition: width 0.5s ease;
+  }
+
+  /* 3 KPI Cards */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin-bottom: 24px;
+  }
+  .kpi-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 22px 24px;
+  }
+  .kpi-label {
+    font-size: 0.76rem;
+    text-transform: uppercase;
+    letter-spacing: 0.09em;
+    color: var(--text-muted);
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+  .kpi-val {
+    font-size: 2.1rem;
+    font-weight: 800;
+    font-family: var(--mono);
+    color: #fff;
+    border-bottom: 2px dotted rgba(56, 189, 248, 0.4);
+    display: inline-block;
+    padding-bottom: 2px;
+    margin-bottom: 6px;
+  }
+  .kpi-sub {
+    font-size: 0.84rem;
+    color: var(--text-muted);
+  }
+
+
+  /* Transparent Formula Breakdown Strip */
+  .formula-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px 24px;
+    margin-bottom: 24px;
+  }
+  .formula-title {
+    font-size: 0.76rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--bb-cyan);
+    font-weight: 800;
+    margin-bottom: 12px;
+  }
+  .formula-items {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--mono);
+    font-size: 0.86rem;
+  }
+  .f-chip {
+    background: rgba(5, 11, 22, 0.65);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 8px 12px;
+    display: inline-flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .f-chip small {
+    font-family: var(--font);
+    font-size: 0.7rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  .f-op {
+    color: var(--text-dim);
+    font-weight: 800;
+    font-size: 1rem;
+  }
+
+  /* What-If Bar */
+  .whatif-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px 24px;
+    margin-bottom: 24px;
+  }
+  .whatif-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .whatif-title {
+    font-size: 0.84rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--bb-cyan);
+  }
+  .whatif-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .whatif-pill {
+    border: 1px solid var(--border);
+    background: rgba(5, 11, 22, 0.6);
+    color: var(--text);
+    padding: 9px 15px;
+    border-radius: 10px;
+    font-size: 0.86rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.18s;
+    font-family: var(--font);
+  }
+  .whatif-pill:hover { border-color: var(--bb-cyan); }
+  .whatif-pill.active {
+    background: rgba(0, 216, 255, 0.16);
+    border-color: var(--bb-cyan);
+    color: #fff;
+    box-shadow: 0 0 16px rgba(0, 216, 255, 0.2);
+  }
+  .pill-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--bb-sky);
+  }
+  .whatif-pill.active .pill-dot { background: var(--good); box-shadow: 0 0 8px var(--good); }
+
+  /* Master-Detail Risk Groups (NO DONUT / NO CIRCLES — Bars + Breakdown) */
+  .master-detail {
+    display: grid;
+    grid-template-columns: 1.25fr 1fr;
+    gap: 24px;
+    margin-bottom: 24px;
+  }
+  .panel-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+  }
+  .panel-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 18px;
+    flex-wrap: wrap;
+  }
+  .panel-kicker {
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--bb-cyan);
+    font-weight: 800;
+  }
+  .panel-hint {
+    font-size: 0.78rem;
+    color: var(--text-dim);
+  }
+  .risk-row {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: all 0.16s;
+    margin-bottom: 6px;
+  }
+  .risk-row:hover {
+    background: rgba(14, 165, 233, 0.08);
+    border-color: rgba(56, 189, 248, 0.25);
+  }
+  .risk-row.selected {
+    background: rgba(0, 216, 255, 0.12);
+    border-color: var(--bb-cyan);
+  }
+  .risk-row.solved {
+    opacity: 0.45;
+  }
+  .risk-chk {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--bb-sky);
+    cursor: pointer;
+  }
+  .risk-bar-wrap {
+    min-width: 0;
+  }
+  .risk-label-line {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 6px;
+  }
+  .risk-pct {
+    font-family: var(--mono);
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #fff;
+    min-width: 54px;
+    text-align: right;
+  }
+
+  /* Breakdown Panel */
+  .breakdown-box {
+    background: rgba(5, 11, 22, 0.55);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 22px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .bd-title {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .bd-stat-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .bd-stat {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 12px 14px;
+  }
+  .bd-stat small {
+    display: block;
+    font-size: 0.74rem;
+    color: var(--text-muted);
+    margin-bottom: 4px;
+  }
+  .bd-stat strong {
+    font-size: 1.2rem;
+    font-family: var(--mono);
+    color: var(--bb-cyan);
+  }
+  .bd-desc {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+  }
+  .bd-tip {
+    margin-top: auto;
+    padding: 14px;
+    border-radius: 12px;
+    background: rgba(14, 165, 233, 0.10);
+    border-left: 3px solid var(--bb-cyan);
+    font-size: 0.88rem;
+    color: #e0f2fe;
+  }
+
+  /* 10x10 Pictogram Section ("100 magyar emberből...") */
+  .picto-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 28px;
+    margin-bottom: 24px;
+  }
+  .picto-header {
+    text-align: center;
+    margin-bottom: 22px;
+  }
+  .picto-header h2 {
+    font-size: clamp(1.35rem, 3vw, 1.85rem);
+    font-weight: 800;
+    margin-bottom: 8px;
+  }
+  .picto-header h2 span { color: var(--bb-cyan); }
+  .age-pills {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 14px;
+  }
+  .age-pill {
+    border: 1px solid var(--border);
+    background: var(--bg-elev);
+    color: var(--text-muted);
+    padding: 7px 16px;
+    border-radius: 999px;
+    font-size: 0.84rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.18s;
+  }
+  .age-pill.active {
+    background: var(--bb-grad);
+    color: #031024;
+    border-color: transparent;
+  }
+  .picto-body {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 32px;
+    align-items: center;
+    margin-top: 24px;
+  }
+  .people-grid {
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    gap: 8px;
+    padding: 16px;
+    background: rgba(5, 11, 22, 0.6);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    justify-items: center;
+  }
+  .person-svg {
+    width: 22px;
+    height: 22px;
+    cursor: pointer;
+    transition: transform 0.15s, opacity 0.2s;
+  }
+  .person-svg:hover { transform: scale(1.25); }
+  .person-svg.dim { opacity: 0.16; }
+  .picto-legend {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .pleg-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 8px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    border: 1px solid transparent;
+    transition: all 0.15s;
+  }
+  .pleg-row:hover, .pleg-row.active {
+    background: rgba(14, 165, 233, 0.12);
+    border-color: rgba(0, 216, 255, 0.35);
+  }
+  .pleg-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+  .pleg-count {
+    font-family: var(--mono);
+    font-weight: 800;
+    font-size: 0.95rem;
+  }
+
+  /* 4 Insight Cards + Preventability Score */
+  .insights-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 24px;
+  }
+  .insight-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 20px;
+  }
+  .insight-ico {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    display: inline-block;
+  }
+  .insight-card h3 {
+    font-size: 0.98rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 6px;
+  }
+  .insight-card p {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+  }
+
+  .prevent-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 28px;
+    text-align: center;
+    margin-bottom: 24px;
+  }
+  .prevent-score {
+    font-size: 2.8rem;
+    font-weight: 900;
+    font-family: var(--mono);
+    color: var(--good);
+    margin: 8px 0 6px;
+  }
+  .prevent-dots {
+    display: grid;
+    grid-template-columns: repeat(20, 1fr);
+    gap: 6px;
+    max-width: 440px;
+    margin: 18px auto 0;
+  }
+  .p-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin: 0 auto;
+    background: var(--border);
+  }
+  .p-dot.lit { background: var(--good); box-shadow: 0 0 6px rgba(16, 185, 129, 0.5); }
+
+  /* Personal Balance (Positives vs Negatives) */
+  .balance-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 24px;
+  }
+  .bal-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 24px;
+  }
+  .bal-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+  }
+  .bal-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .bal-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 12px;
+    border-radius: 10px;
+    background: rgba(5, 11, 22, 0.55);
+    border: 1px solid rgba(255,255,255,0.05);
+    font-size: 0.88rem;
+  }
+
+  /* Life Simulator Modal */
+  .sim-bar-box {
+    display: none;
+    background: rgba(0, 216, 255, 0.08);
+    border: 1px solid var(--bb-cyan);
+    border-radius: 16px;
+    padding: 18px 22px;
+    margin-bottom: 24px;
+  }
+  .sim-bar-box.show { display: block; }
+  .sim-meta {
+    display: flex;
+    justify-content: space-between;
+    font-family: var(--mono);
+    font-size: 0.92rem;
+    margin-bottom: 10px;
+  }
+  .sim-track {
+    width: 100%;
+    height: 12px;
+    border-radius: 999px;
+    background: var(--bg);
+    overflow: hidden;
+  }
+  .sim-fill {
+    height: 100%;
+    width: 0%;
+    background: var(--bb-grad);
+    transition: width 0.08s linear;
+  }
+
+  /* FAQ Accordion */
+  .faq-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 24px;
+    margin-top: 24px;
+  }
+  .faq-item {
+    border-bottom: 1px solid var(--border);
+  }
+  .faq-item:last-child { border-bottom: none; }
+  .faq-q {
+    width: 100%;
+    text-align: left;
+    background: transparent;
+    border: none;
+    color: #fff;
+    font-family: var(--font);
+    font-size: 1rem;
+    font-weight: 700;
+    padding: 16px 4px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+  }
+  .faq-q span.ico {
+    color: var(--bb-cyan);
+    font-size: 1.3rem;
+    font-family: var(--mono);
+  }
+  .faq-a {
+    display: none;
+    padding: 0 4px 16px;
+    color: var(--text-muted);
+    font-size: 0.92rem;
+    line-height: 1.6;
+  }
+  .faq-a strong { color: var(--bb-cyan); }
+  .faq-item.open .faq-a { display: block; }
+
+  /* Footer with Bottom Bluebearry Logo */
+  footer {
+    border-top: 1px solid var(--border);
+    background: rgba(5, 11, 22, 0.92);
+    padding: 36px 20px;
+    margin-top: auto;
+  }
+  .footer-inner {
+    max-width: 1160px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 14px;
+  }
+  .footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+  }
+  .footer-brand img {
+    width: 54px;
+    height: 54px;
+    border-radius: 14px;
+    box-shadow: 0 6px 20px rgba(0, 216, 255, 0.30);
+  }
+  .footer-brand-name {
+    font-weight: 900;
+    font-size: 1.15rem;
+    letter-spacing: 0.06em;
+    background: var(--bb-grad);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .footer-disclaimer {
+    max-width: 720px;
+    font-size: 0.8rem;
+    color: var(--text-dim);
+    line-height: 1.6;
+  }
+
+  /* Responsive Breakpoints */
+  @media (max-width: 960px) {
+    .questions-grid { grid-template-columns: 1fr; gap: 20px; }
+    .q-card.span-2 { grid-column: span 1; }
+    .control-strip { grid-template-columns: 1fr; }
+    .hero-dash-card { grid-template-columns: 1fr; }
+    .carousel-box { border-right: none; border-bottom: 1px solid var(--border); padding-right: 0; padding-bottom: 20px; min-height: auto; }
+    .master-detail { grid-template-columns: 1fr; }
+    .picto-body { grid-template-columns: 1fr; }
+    .insights-grid { grid-template-columns: repeat(2, 1fr); }
+    .kpi-grid { grid-template-columns: 1fr; }
+    .balance-grid { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 600px) {
+    .top-bar-inner { justify-content: center; }
+    .choices-grid { grid-template-columns: 1fr; }
+    .bmi-inputs { grid-template-columns: 1fr; }
+    .insights-grid { grid-template-columns: 1fr; }
+    .q-card { padding: 20px; }
+    .nav-tab { padding: 8px 12px; font-size: 0.82rem; }
+    .person-svg { width: 18px; height: 18px; }
+    .prevent-dots { grid-template-columns: repeat(10, 1fr); }
+  }
+</style>
+</head>
+<body>
+
+  <!-- FELSŐ NAVIGÁCIÓ ÉS BLUEBEARRY LOGÓ -->
+  <header class="top-bar">
+    <div class="top-bar-inner">
+      <a href="#top" class="brand-mini" onclick="switchView('quiz'); return false;">
+        <img src="data:image/png;base64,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" alt="Bluebearry logó">
+        <span class="brand-mini-text">Bluebearry Creative Studio</span>
+      </a>
+
+      <nav class="nav-tabs" aria-label="Fő navigáció">
+        <button type="button" id="tabQuiz" class="nav-tab active" onclick="switchView('quiz')">Kérdőív</button>
+        <button type="button" id="tabCompare" class="nav-tab" onclick="switchView('compare')">Összehasonlítva az országos átlaggal</button>
+      </nav>
+
+      <div id="progressPill" class="progress-pill">1 / 21</div>
+    </div>
+    <div class="progress-track">
+      <div id="progressFill" class="progress-fill"></div>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+
+    <!-- KÖZÉPRE IGAZÍTOTT FŐCÍM BLUEBEARRY KÉKKEL -->
+    <section class="hero-header">
+      <h1 class="hero-title">Meddig élhetsz?</h1>
+      <div class="hero-badge">Bluebearry Creative Studio • Statisztikai Élettartam-becslő</div>
+    </section>
+
+    <!-- ================= 1. NÉZET: KÉRDŐÍV ================= -->
+    <section id="viewQuiz" class="view-section active">
+      <div id="errorBanner" class="error-banner"></div>
+
+      <form id="quizForm" novalidate>
+        <div id="questionsGrid" class="questions-grid"></div>
+
+        <div class="submit-wrap">
+          <button type="submit" class="btn-primary">
+            <span>Eredmény kiszámítása és összehasonlítás</span>
+            <span>→</span>
+          </button>
+        </div>
+      </form>
+    </section>
+
+    <!-- ================= 2. NÉZET: ÖSSZEHASONLÍTVA AZ ORSZÁGOS ÁTLAGGAL ================= -->
+    <section id="viewCompare" class="view-section">
+
+      <!-- Jelzés, ha még nincs kitöltve a kérdőív -->
+      <div id="incompleteNotice" class="notice-pill">
+        <span>Jelenleg az <strong>országos magyar átlagot</strong> látod. A pontos személyes becsléshez töltsd ki a Kérdőívet!</span>
+        <button type="button" class="btn-mini" onclick="switchView('quiz')">Ugrás a kérdőívhez</button>
+      </div>
+
+      <!-- Gyors vezérlősáv -->
+      <div class="control-strip">
+        <div>
+          <div class="ctrl-label">
+            <span>Jelenlegi életkorod</span>
+            <strong id="dashAgeVal">35 év</strong>
+          </div>
+          <input type="range" id="dashAgeSlider" min="14" max="95" value="35">
+        </div>
+
+        <div>
+          <div class="ctrl-label"><span>Nem</span></div>
+          <div class="seg-toggle">
+            <button type="button" id="dashMaleBtn" class="seg-btn active" onclick="setDashGender('male')">Férfi</button>
+            <button type="button" id="dashFemaleBtn" class="seg-btn" onclick="setDashGender('female')">Nő</button>
+          </div>
+        </div>
+
+        <div class="action-btns">
+          <button type="button" class="btn-secondary" onclick="runLifeSimulation()">▶ Futtasd az életedet</button>
+          <button type="button" class="btn-primary" style="padding:12px 20px; font-size:0.88rem;" onclick="downloadLifeCard()">✦ Életkártyám mentése</button>
+        </div>
+      </div>
+
+      <!-- Életszimulátor sáv -->
+      <div id="simBarBox" class="sim-bar-box">
+        <div class="sim-meta">
+          <span id="simStatusText">Életszimuláció fut...</span>
+          <strong id="simAgeCounter" style="color: var(--bb-cyan);">35 év</strong>
+        </div>
+        <div class="sim-track">
+          <div id="simFill" class="sim-fill"></div>
+        </div>
+      </div>
+
+      <!-- Kétoszlopos Hero kártya (3 diás lapozó + Top 5 sáv) -->
+      <div class="hero-dash-card">
+        <div class="carousel-box">
+          <div>
+            <div id="carKicker" class="carousel-kicker">BECSÜLT VÁRHATÓ ÉLETTARTAM</div>
+            <div id="carBig" class="carousel-big">73.3</div>
+            <p id="carDesc" class="carousel-desc">Magyarországi átlag (2024): 76,7 év — férfiak 73,3 év · nők 80,0 év.</p>
+          </div>
+          <div class="carousel-nav">
+            <button type="button" class="car-arrow" onclick="moveSlide(-1)" aria-label="Előző">‹</button>
+            <div class="car-dots">
+              <span class="car-dot active" onclick="setSlide(0)"></span>
+              <span class="car-dot" onclick="setSlide(1)"></span>
+              <span class="car-dot" onclick="setSlide(2)"></span>
+            </div>
+            <button type="button" class="car-arrow" onclick="moveSlide(1)" aria-label="Következő">›</button>
+          </div>
+        </div>
+
+        <div>
+          <div class="top5-title">Top 5 kockázati tényező a te profilodban (vs. országos átlag)</div>
+          <div id="top5Container"></div>
+        </div>
+      </div>
+
+      <!-- 3 KPI kártya -->
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-label">Várható hátralévő élettartam</div>
+          <div id="kpiRemaining" class="kpi-val">38,3 év</div>
+          <div id="kpiEstYear" class="kpi-sub">Becsült évszám: 2064</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Az országos átlaghoz képest</div>
+          <div id="kpiDiff" class="kpi-val">0,0 év</div>
+          <div id="kpiDiffSub" class="kpi-sub">Magyar bázis: 73,3 év (férfi)</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Éves statisztikai kockázat</div>
+          <div id="kpiAnnualRisk" class="kpi-val">0,18%</div>
+          <div class="kpi-sub">A jelenlegi életkorodban (becsült)</div>
+        </div>
+      </div>
+
+      <!-- Átlátható számítási képlet ("Hogyan jött ki?") -->
+      <div class="formula-card">
+        <div class="formula-title">Hogyan jött ki ez a becslés? (Szigorított statisztikai modell)</div>
+        <div id="formulaItems" class="formula-items"></div>
+      </div>
+
+      <!-- MI VAN, HA... interaktív életmód-szimulátor -->
+      <div class="whatif-card">
+        <div class="whatif-head">
+          <span class="whatif-title">✦ Mi van, ha változtatsz? (Valós idejű szimulátor)</span>
+          <button type="button" class="btn-secondary" style="padding:6px 12px; font-size:0.78rem;" onclick="resetWhatIf()">Visszaállítás</button>
+        </div>
+        <div id="whatIfPills" class="whatif-pills"></div>
+      </div>
+
+      <!-- Kockázati csoportok (CSAK SÁVOK — KÉT KÖR NÉLKÜL) + LEBONTÁS -->
+      <div class="master-detail">
+        <div class="panel-card">
+          <div class="panel-head">
+            <span class="panel-kicker">Kockázati csoportok • Sávos bontás</span>
+            <span class="panel-hint">Pipáld ki a „megoldás” dobozt vagy kattints egy sorra</span>
+          </div>
+          <div id="riskListContainer"></div>
+        </div>
+
+        <div class="panel-card">
+          <div class="panel-head">
+            <span class="panel-kicker">Lebontás</span>
+            <span id="bdBadge" class="badge-delta badge-blue">Kiválasztott csoport</span>
+          </div>
+          <div id="breakdownBox" class="breakdown-box"></div>
+        </div>
+      </div>
+
+      <!-- 100 magyar emberből ez történt (10x10 piktogram) -->
+      <div class="picto-card">
+        <div class="picto-header">
+          <h2><span>100 magyar emberből</span> (<span id="pictoAgeLabel">összes korosztály</span>) ez történt</h2>
+          <p style="color: var(--text-muted); font-size: 0.9rem;">Magyarország 2024-es halálozási arányai alapján • Koppints egy kategóriára a kiemeléshez!</p>
+          <div class="age-pills" id="pictoAgePills">
+            <button type="button" class="age-pill active" onclick="setPictoAge('all', this)">Minden korosztály</button>
+            <button type="button" class="age-pill" onclick="setPictoAge('30-49', this)">30–49 év</button>
+            <button type="button" class="age-pill" onclick="setPictoAge('50-69', this)">50–69 év</button>
+            <button type="button" class="age-pill" onclick="setPictoAge('70+', this)">70+ év</button>
+          </div>
+        </div>
+        <div class="picto-body">
+          <div id="peopleGrid" class="people-grid"></div>
+          <div id="pictoLegend" class="picto-legend"></div>
+        </div>
+      </div>
+
+      <!-- 4 korosztályos kártya -->
+      <div class="insights-grid" id="insightsGrid">
+        <div class="insight-card">
+          <span class="insight-ico">⏳</span>
+          <h3>Az öregedés fokozatos</h3>
+          <p>35–40 éves kortól a regeneráció lassulni kezd, ezért a rendszeres mozgás és az alvás értéke megsokszorozódik.</p>
+        </div>
+        <div class="insight-card">
+          <span class="insight-ico">📊</span>
+          <h3>A szokások összeadódnak</h3>
+          <p>A dohányzás, az alkohol, a feldolgozott ételek és az ülő életmód hatása évtizedek alatt adódik össze.</p>
+        </div>
+        <div class="insight-card">
+          <span class="insight-ico">🛡️</span>
+          <h3>Nagy része megelőzhető</h3>
+          <p>A 75 év alatti egészségügyi kockázatok jelentős hányada tudatos életmóddal és időben elkezdett változtatással csökkenthető.</p>
+        </div>
+        <div class="insight-card">
+          <span class="insight-ico">🩺</span>
+          <h3>Figyeld meg időben</h3>
+          <p>Az éves alap labor, vérnyomás-ellenőrzés és szűrések még azelőtt jelzik a problémát, hogy tünetet okozna.</p>
+        </div>
+      </div>
+
+      <!-- Megelőzhetőségi pontszám kártya -->
+      <div class="prevent-card">
+        <span class="hero-badge" style="margin-bottom:6px;">Megelőzhetőségi mutató • 75 év alatt</span>
+        <div id="preventScoreText" class="prevent-score">83 / 100</div>
+        <p style="color: var(--text-muted); max-width: 560px; margin: 0 auto; font-size: 0.92rem;">
+          A nemzetközi és magyar népegészségügyi adatok szerint a 75 év előtti korai kockázatok túlnyomó része életmóddal és korai szűréssel befolyásolható.
+        </p>
+        <div id="preventDots" class="prevent-dots"></div>
+      </div>
+
+      <!-- Személyes Életkor-mérleg (Pozitív vs Negatív) -->
+      <div id="personalBalanceWrap" class="balance-grid" style="display:none;">
+        <div class="bal-card">
+          <div class="bal-head">
+            <h3 style="font-size:1.05rem;">Pozitív szokásaid</h3>
+            <span id="posBadge" class="badge-delta badge-good">+0 év</span>
+          </div>
+          <ul id="posList" class="bal-list"></ul>
+        </div>
+        <div class="bal-card">
+          <div class="bal-head">
+            <h3 style="font-size:1.05rem;">Fejleszthető területek</h3>
+            <span id="negBadge" class="badge-delta badge-risk">0 év</span>
+          </div>
+          <ul id="negList" class="bal-list"></ul>
+        </div>
+      </div>
+
+      <!-- Lenyitható GYIK harmonika -->
+      <div class="faq-card">
+        <div class="panel-kicker" style="margin-bottom:10px;">Gyakori kérdések</div>
+        <div class="faq-item open">
+          <button type="button" class="faq-q" onclick="toggleFaq(this)">
+            <span>Mennyi a magyarok várható élettartama?</span>
+            <span class="ico">−</span>
+          </button>
+          <div class="faq-a">
+            <strong>76,7 év</strong> születéskor (2024-es adatok alapján): <strong>73,3 év</strong> a férfiaknál és <strong>80,0 év</strong> a nőknél.
+          </div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" onclick="toggleFaq(this)">
+            <span>Hogyan számol a Bluebearry „Meddig élhetsz?” alkalmazás?</span>
+            <span class="ico">+</span>
+          </button>
+          <div class="faq-a">
+            A magyarországi nem szerinti statisztikai alapélettartamból indul ki (férfiak: 73,3 év, nők: 80,0 év), majd a 21 életmódbeli, egészségügyi és családi előzményre vonatkozó válaszod alapján, szigorú súlyozással és kockázat-halmozódási korrekcióval számolja ki a becslést.
+          </div>
+        </div>
+      </div>
+
+      <div style="text-align:center; margin-top:28px;">
+        <button type="button" class="btn-secondary" onclick="switchView('quiz')">← Vissza a kérdőívhez / Válaszok módosítása</button>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- ALSÓ LÁBLÉC ÉS BLUEBEARRY LOGÓ -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="data:image/png;base64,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" alt="Bluebearry logó">
+        <span class="footer-brand-name">Bluebearry Creative Studio</span>
+      </div>
+      <p style="font-size: 0.88rem; color: var(--text-muted); font-weight: 600;">
+        Meddig élhetsz? • Bluebearry Creative Studio • 2026
+      </p>
+      <p style="font-size: 0.9rem; font-weight: 600;">
+        <a href="mailto:bluebearrystudio@yahoo.com" style="color: var(--bb-cyan); text-decoration: none; border-bottom: 1px dashed rgba(0,216,255,0.45); padding-bottom: 2px;">
+          ✉ bluebearrystudio@yahoo.com
+        </a>
+      </p>
+      <p class="footer-disclaimer">
+        Figyelmeztetés: Az alkalmazás általános népességi statisztikákon (WHO / hazai adatok) alapuló, tájékoztató és figyelemfelkeltő becslést ad. Az eredmény nem minősül orvosi diagnózisnak vagy egészségügyi tanácsadásnak.
+      </p>
+    </div>
+  </footer>
+
+<script>
+(function() {
+  'use strict';
+  // Alap másolás- és mentésvédelem (jobb klikk, Ctrl+S, Ctrl+U, F12 tiltása)
+  document.addEventListener('contextmenu', function(e) { e.preventDefault(); });
+  document.addEventListener('keydown', function(e) {
+    const k = (e.key || '').toLowerCase();
+    if (
+      e.key === 'F12' ||
+      ((e.ctrlKey || e.metaKey) && (k === 's' || k === 'u' || k === 'c' || k === 'p')) ||
+      ((e.ctrlKey || e.metaKey) && e.shiftKey && (k === 'i' || k === 'j' || k === 'c'))
+    ) {
+      e.preventDefault();
+      return false;
+    }
+  });
+
+
+  const CURRENT_YEAR = 2026;
+  const BASE_AGE = { male: 73.3, female: 80.0 };
+  const LOGO_SRC = "data:image/png;base64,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";
+
+  // 21 szigorított statisztikai és egészségügyi kérdés
+  const QUESTIONS = [
+    {
+      id: 'gender', number: 1, title: 'Biológiai nem',
+      subtitle: 'A magyarországi statisztikai bázisélettartam alapja.',
+      type: 'choice',
+      options: [
+        { label: 'Férfi', sub: 'Magyar bázis: 73,3 év', value: 'male', baseAge: 73.3 },
+        { label: 'Nő', sub: 'Magyar bázis: 80,0 év', value: 'female', baseAge: 80.0 }
+      ]
+    },
+    {
+      id: 'age', number: 2, title: 'Jelenlegi életkorod',
+      subtitle: 'Állítsd be a csúszkával vagy írd be pontosan (14–95 év).',
+      type: 'age', min: 14, max: 95, defaultValue: 35
+    },
+    {
+      id: 'smoking', number: 3, title: 'Dohányzás',
+      subtitle: 'A dohányzás a legerősebb befolyásolható kockázati tényező.',
+      type: 'choice',
+      options: [
+        { label: 'Soha nem dohányoztam', delta: 1.0, riskMod: { cardio: -0.10, cancer: -0.18, resp: -0.35 } },
+        { label: 'Már leszoktam', delta: -0.5, riskMod: { cardio: 0.04, cancer: 0.06, resp: 0.10 } },
+        { label: 'Alkalmi dohányos', delta: -3.0, riskMod: { cardio: 0.15, cancer: 0.22, resp: 0.35 } },
+        { label: 'Napi dohányos', delta: -8.5, riskMod: { cardio: 0.35, cancer: 0.55, resp: 0.95 } }
+      ]
+    },
+    {
+      id: 'alcohol', number: 4, title: 'Alkoholfogyasztás',
+      subtitle: 'Milyen gyakran fogyasztasz alkoholt?',
+      type: 'choice',
+      options: [
+        { label: 'Nem vagy alig iszom', delta: 0.8, riskMod: { digest: -0.25, cardio: -0.05 } },
+        { label: 'Mérsékelt fogyasztás', delta: -0.5, riskMod: { digest: 0.08 } },
+        { label: 'Rendszeres / nagyobb mennyiség', delta: -6.0, riskMod: { digest: 0.85, cardio: 0.20, cancer: 0.20 } }
+      ]
+    },
+    {
+      id: 'exercise', number: 5, title: 'Testmozgás',
+      subtitle: 'Heti hányszor végzel legalább 30 perc aktív mozgást?',
+      type: 'choice',
+      options: [
+        { label: 'Napi / heti 4+ alkalom', delta: 2.5, riskMod: { cardio: -0.22, endo: -0.30, mental: -0.15 } },
+        { label: 'Heti 2–3 alkalom', delta: 1.2, riskMod: { cardio: -0.12, endo: -0.15 } },
+        { label: 'Ritkán mozgok', delta: -1.0, riskMod: { cardio: 0.10, endo: 0.15 } },
+        { label: 'Ülő életmód', delta: -3.5, riskMod: { cardio: 0.28, endo: 0.40 } }
+      ]
+    },
+    {
+      id: 'diet', number: 6, title: 'Táplálkozási szokások',
+      subtitle: 'Mi jellemzi leginkább a mindennapi étrendedet?',
+      type: 'choice',
+      options: [
+        { label: 'Sok gyümölcs, zöldség, tudatos étrend', delta: 1.8, riskMod: { cardio: -0.15, cancer: -0.10, digest: -0.15 } },
+        { label: 'Átlagos vegyes étrend', delta: -0.5, riskMod: { cardio: 0.05 } },
+        { label: 'Sok zsíros, nehéz étel', delta: -3.0, riskMod: { cardio: 0.25, digest: 0.25, endo: 0.25 } },
+        { label: 'Sok feldolgozott étel, cukor és gyorsétel', delta: -4.0, riskMod: { cardio: 0.28, endo: 0.55, digest: 0.30 } }
+      ]
+    },
+    {
+      id: 'sleep', number: 7, title: 'Alvás',
+      subtitle: 'Átlagosan mennyit alszol egy éjszaka?',
+      type: 'choice',
+      options: [
+        { label: 'Rendszeres 7–8 óra', delta: 1.0, riskMod: { cardio: -0.08, mental: -0.18 } },
+        { label: 'Változó, kb. 6 óra', delta: -0.8, riskMod: { cardio: 0.06, mental: 0.08 } },
+        { label: 'Krónikus alváshiány (< 5 óra)', delta: -3.5, riskMod: { cardio: 0.22, mental: 0.35, external: 0.25 } }
+      ]
+    },
+    {
+      id: 'stress', number: 8, title: 'Stressz-szint',
+      subtitle: 'Mennyire jellemző rád a mindennapi feszültség?',
+      type: 'choice',
+      options: [
+        { label: 'Alacsony / jól kezelt', delta: 1.2, riskMod: { cardio: -0.10, mental: -0.20 } },
+        { label: 'Közepes', delta: -0.5, riskMod: { cardio: 0.06 } },
+        { label: 'Állandó magas stressz', delta: -4.5, riskMod: { cardio: 0.28, mental: 0.40 } }
+      ]
+    },
+    {
+      id: 'bmi', number: 9, title: 'Testalkat / BMI jelleg',
+      subtitle: 'Használhatod az alábbi beépített BMI-kalkulátort is a pontos besoroláshoz.',
+      type: 'choice', span2: true, hasBmiHelper: true,
+      options: [
+        { label: 'Ideális tartomány', sub: 'BMI 18,5 – 24,9', value: 'ideal', delta: 1.2, riskMod: { cardio: -0.10, endo: -0.25 } },
+        { label: 'Enyhe túlsúly', sub: 'BMI 25,0 – 29,9', value: 'over', delta: -1.5, riskMod: { cardio: 0.14, endo: 0.30 } },
+        { label: 'Jelentős túlsúly', sub: 'BMI 30,0+', value: 'obese', delta: -5.0, riskMod: { cardio: 0.35, endo: 0.75 } },
+        { label: 'Alultápláltság', sub: 'BMI < 18,5', value: 'under', delta: -2.5, riskMod: { resp: 0.18 } }
+      ]
+    },
+    {
+      id: 'location', number: 10, title: 'Hol élsz?',
+      subtitle: 'A levegőminőség, a mindennapi stressz és az ellátás elérhetősége is befolyásolja.',
+      type: 'choice',
+      options: [
+        { label: 'Faluban', sub: 'Nyugodtabb környezet, tisztább levegő', delta: 0.3, riskMod: { resp: -0.08, mental: -0.05 } },
+        { label: 'Kisvárosban', sub: 'Kiegyensúlyozott környezet és ellátás', delta: 0.5, riskMod: { resp: -0.05, mental: -0.05 } },
+        { label: 'Fővárosban / nagyvárosban', sub: 'Nagyobb forgalom, légszennyezés és pörgés', delta: -0.6, riskMod: { resp: 0.12, external: 0.08, mental: 0.06 } }
+      ]
+    },
+    {
+      id: 'going_out', number: 11, title: 'Mennyire mozogsz ki?',
+      subtitle: 'Mennyire jellemző rád az otthonülő rutin vagy éppen a kockázatvállalás (pl. gyorshajtás)?',
+      type: 'choice',
+      options: [
+        { label: 'Otthonülő típus vagyok', sub: 'Kevés külső veszély, de passzívabb rutin', delta: -1.0, riskMod: { external: -0.20, cardio: 0.10, mental: 0.10 } },
+        { label: 'Néha kimozdulok, átlagosan élek', sub: 'Kiegyensúlyozott, biztonságos mindennapok', delta: 0.8, riskMod: { external: -0.05, mental: -0.08 } },
+        { label: 'Aktív vagyok, de óvatos', sub: 'Sok program, tudatos biztonság', delta: 1.2, riskMod: { mental: -0.12, cardio: -0.08 } },
+        { label: 'Veszélyesen élek', sub: 'Gyorshajtás, extrém vagy kockázatos szokások', delta: -4.5, riskMod: { external: 0.95 } }
+      ]
+    },
+    {
+      id: 'genetics', number: 12, title: 'Családi élettartam (genetika)',
+      subtitle: 'Milyen hosszú életkor jellemző a közeli felmenőidre?',
+      type: 'choice',
+      options: [
+        { label: 'Több felmenő 85+ évig élt', delta: 2.5, riskMod: { cardio: -0.12, cancer: -0.12 } },
+        { label: 'Átlagos (70–80 év)', delta: 0.0, riskMod: {} },
+        { label: 'Korai halálozások (< 65 év)', delta: -3.5, riskMod: { cardio: 0.25, cancer: 0.18 } }
+      ]
+    },
+    {
+      id: 'social', number: 13, title: 'Társas kapcsolatok',
+      subtitle: 'Milyen erős a családi és baráti védőhálód?',
+      type: 'choice',
+      options: [
+        { label: 'Erős családi / baráti háttér', delta: 1.5, riskMod: { mental: -0.25, external: -0.15 } },
+        { label: 'Átlagos', delta: 0.0, riskMod: {} },
+        { label: 'Magányos / elszigetelt', delta: -3.5, riskMod: { mental: 0.40, cardio: 0.12 } }
+      ]
+    },
+    {
+      id: 'checkups', number: 14, title: 'Orvosi szűrések és megelőzés',
+      subtitle: 'Hogyan állsz a megelőző vizsgálatokhoz?',
+      type: 'choice',
+      options: [
+        { label: 'Rendszeres éves szűrés', delta: 1.2, riskMod: { cancer: -0.18, cardio: -0.12 } },
+        { label: 'Csak panasz esetén megyek', delta: -0.8, riskMod: { cancer: 0.08, cardio: 0.06 } },
+        { label: 'Kerülöm az orvost', delta: -2.8, riskMod: { cancer: 0.25, cardio: 0.18 } }
+      ]
+    },
+    {
+      id: 'water', number: 15, title: 'Vízfogyasztás',
+      subtitle: 'Mennyi tiszta vizet iszol naponta?',
+      type: 'choice',
+      options: [
+        { label: 'Napi 2+ liter víz', delta: 0.6, riskMod: { digest: -0.08 } },
+        { label: '1–2 liter víz', delta: 0.0, riskMod: {} },
+        { label: 'Kevés víz, sok cukros üdítő', delta: -1.8, riskMod: { endo: 0.25, digest: 0.15 } }
+      ]
+    },
+    {
+      id: 'mental', number: 16, title: 'Mentális aktivitás',
+      subtitle: 'Mennyire tartod edzésben az elmédet?',
+      type: 'choice',
+      options: [
+        { label: 'Folyamatos tanulás, új készségek', delta: 1.0, riskMod: { mental: -0.25 } },
+        { label: 'Átlagos', delta: 0.0, riskMod: {} },
+        { label: 'Passzív rutin', delta: -1.2, riskMod: { mental: 0.20 } }
+      ]
+    },
+    {
+      id: 'fam_cardio', number: 17, title: 'Szív- és érrendszeri előzmények',
+      subtitle: 'Előfordult-e infarktus, stroke vagy magas vérnyomás a családban vagy nálad?',
+      type: 'choice',
+      options: [
+        { label: 'Nincs ismert előzmény', delta: 0.8, riskMod: { cardio: -0.12 } },
+        { label: 'Családban időskorban (65+ év)', delta: -1.0, riskMod: { cardio: 0.12 } },
+        { label: 'Családban korán (< 65 év) / saját kezelt', delta: -3.0, riskMod: { cardio: 0.35 } },
+        { label: 'Saját szívbetegség / kezeletlen vérnyomás', delta: -6.0, riskMod: { cardio: 0.75 } }
+      ]
+    },
+    {
+      id: 'fam_cancer', number: 18, title: 'Daganatos betegségek előzménye',
+      subtitle: 'Volt-e rosszindulatú daganatos megbetegedés közeli rokonnál vagy nálad?',
+      type: 'choice',
+      options: [
+        { label: 'Nincs ismert előzmény', delta: 0.5, riskMod: { cancer: -0.10 } },
+        { label: 'Egy időskori eset a családban', delta: -1.0, riskMod: { cancer: 0.12 } },
+        { label: 'Szülőnél vagy testvérnél előfordult', delta: -3.0, riskMod: { cancer: 0.38 } },
+        { label: 'Halmozott családi / saját korábbi eset', delta: -5.5, riskMod: { cancer: 0.70 } }
+      ]
+    },
+    {
+      id: 'fam_endo', number: 19, title: 'Endokrin és cukorbetegség',
+      subtitle: 'Van-e cukorbetegség, inzulinrezisztencia vagy pajzsmirigy-probléma a családban / nálad?',
+      type: 'choice',
+      options: [
+        { label: 'Nincs, normál vércukorszint', delta: 0.5, riskMod: { endo: -0.15 } },
+        { label: 'Családi hajlam / enyhe inzulinrezisztencia', delta: -1.5, riskMod: { endo: 0.30, cardio: 0.08 } },
+        { label: 'Kezelt cukorbetegség / anyagcsere-zavar', delta: -3.5, riskMod: { endo: 0.65, cardio: 0.18 } },
+        { label: 'Rosszul beállított / kezeletlen cukorbetegség', delta: -6.5, riskMod: { endo: 1.10, cardio: 0.35 } }
+      ]
+    },
+    {
+      id: 'resp_liver', number: 20, title: 'Légzőszervi és máj-/emésztőszervi állapot',
+      subtitle: 'Fennáll-e asztma, COPD, krónikus hörghurut, zsírmáj vagy tartós emésztési gond?',
+      type: 'choice',
+      options: [
+        { label: 'Teljesen panaszmentes', delta: 0.5, riskMod: { resp: -0.10, digest: -0.10 } },
+        { label: 'Enyhe / szezonális (pl. allergia, reflux)', delta: -0.5, riskMod: { resp: 0.06, digest: 0.06 } },
+        { label: 'Krónikus, de kezelt (pl. asztma, zsírmáj)', delta: -2.5, riskMod: { resp: 0.35, digest: 0.35 } },
+        { label: 'Súlyos vagy kezeletlen légúti / májbetegség', delta: -5.5, riskMod: { resp: 0.80, digest: 0.80 } }
+      ]
+    },
+    {
+      id: 'bp_labs', number: 21, title: 'Vérnyomás és laborértékek kontrollja',
+      subtitle: 'Milyenek a legutóbbi vérnyomás-, koleszterin- és vércukorértékeid?',
+      type: 'choice',
+      options: [
+        { label: 'Minden értékem normál tartományban van', delta: 1.0, riskMod: { cardio: -0.12, endo: -0.10 } },
+        { label: 'Határértéken van, vagy rég nem mértem', delta: -1.2, riskMod: { cardio: 0.12, endo: 0.12 } },
+        { label: 'Emelkedett, de gyógyszerrel jól beállított', delta: -2.5, riskMod: { cardio: 0.25, endo: 0.20 } },
+        { label: 'Tartósan magas és nem kezelem', delta: -5.5, riskMod: { cardio: 0.65, endo: 0.45 } }
+      ]
+    }
+  ];
+
+  // Fő kockázati csoportok (magyar 2024 arányokkal, kizárólag kék/cián/türkiz/borostyán/narancs színekkel)
+  const RISK_GROUPS = [
+    {
+      id: 'cardio', name: 'Szív- és érrendszeri', basePct: 47.3, solveYears: 4.8, color: '#00d8ff',
+      desc: 'Magyarországon a leggyakoribb kockázati csoport. A vérnyomás, a rendszeres mozgás, a testsúly és a füstmentesség csökkenti a legerősebben.',
+      tip: 'Napi 30 perc tempós séta, sócsökkentés és évenkénti vérnyomás- és koleszterinmérés drasztikusan javítja a kilátásokat.'
+    },
+    {
+      id: 'cancer', name: 'Daganatos betegségek', basePct: 25.1, solveYears: 3.4, color: '#0ea5e9',
+      desc: 'A második legnagyobb csoport. A korai felismerés és a dohányzás elhagyása a leghatékonyabb védelem.',
+      tip: 'Ne hagyd ki a korosztályodnak ajánlott szűrővizsgálatokat, és részesítsd előnyben a rostban gazdag, természetes ételeket.'
+    },
+    {
+      id: 'resp', name: 'Légzőszervi betegségek', basePct: 6.5, solveYears: 1.2, color: '#3b82f6',
+      desc: 'A tüdő és a légutak egészségét elsősorban a dohányfüst, a levegőminőség és a mozgáshiány terheli.',
+      tip: 'A füstmentesség és a rendszeres kardió mozgás növeli a tüdőkapacitást és az ellenálló képességet.'
+    },
+    {
+      id: 'digest', name: 'Emésztőrendszer és máj', basePct: 4.8, solveYears: 1.1, color: '#2dd4bf',
+      desc: 'A máj és az emésztőrendszer állapotát az alkoholfogyasztás, a cukros ételek és a folyadékbevitel határozza meg leginkább.',
+      tip: 'Iktass be rendszeres alkoholmentes napokat, igyál napi 2+ liter tiszta vizet és csökkentsd a feldolgozott élelmiszereket.'
+    },
+    {
+      id: 'external', name: 'Külső okok és balesetek', basePct: 4.1, solveYears: 0.9, color: '#f59e0b',
+      desc: 'Közlekedési balesetek, esések és egyéb külső sérülések. A kipihentség és a tudatos figyelem sokat számít.',
+      tip: 'A kialvatlanság növeli a baleseti kockázatot — a 7–8 óra alvás a közlekedésben és a munkában is véd.'
+    },
+    {
+      id: 'mental', name: 'Mentális és idegrendszeri', basePct: 5.5, solveYears: 1.0, color: '#6366f1',
+      desc: 'A tartós stressz, az elszigeteltség és az alváshiány hosszú távon az idegrendszert is megterheli.',
+      tip: 'Az erős társas kapcsolatok, az új készségek tanulása és a napi kikapcsolódás bizonyítottan védi az elmét.'
+    },
+    {
+      id: 'endo', name: 'Endokrin és cukorbetegség', basePct: 3.1, solveYears: 0.8, color: '#f97316',
+      desc: 'Az anyagcsere-egészség szorosan összefügg a BMI-vel, a mozgással és a cukorfogyasztással.',
+      tip: 'Már 5–7% testsúlycsökkenés és a finomított cukrok visszaszorítása látványosan javítja az inzulinérzékenységet.'
+    }
+  ];
+
+  // "Mi van, ha..." szimulátor opciók
+  const WHAT_IF_OPTIONS = [
+    { id: 'no_smoke', label: 'Dohányzás elhagyva', bonus: 4.5, targets: { smoking: true } },
+    { id: 'active_move', label: 'Heti 4× mozgás', bonus: 3.2, targets: { exercise: true } },
+    { id: 'ideal_bmi', label: 'Ideális testsúly (BMI)', bonus: 2.5, targets: { bmi: true } },
+    { id: 'low_stress', label: 'Alacsony stressz + 8ó alvás', bonus: 2.8, targets: { stress: true } },
+    { id: 'clean_diet', label: 'Tudatos étrend', bonus: 2.2, targets: { diet: true } },
+    { id: 'yearly_check', label: 'Rendszeres éves szűrés', bonus: 1.6, targets: { checkups: true } }
+  ];
+
+  // 100 magyar emberből (korosztályos piktogram adatok)
+  const PICTO_DATA = {
+    'all': {
+      label: 'összes korosztály',
+      prevent: 83,
+      items: [
+        { name: 'Szív és erek', count: 47, color: '#00d8ff' },
+        { name: 'Daganatos betegségek', count: 25, color: '#0ea5e9' },
+        { name: 'Tüdő és légzés', count: 7, color: '#3b82f6' },
+        { name: 'Bél és máj', count: 5, color: '#2dd4bf' },
+        { name: 'Balesetek és sérülések', count: 4, color: '#f59e0b' },
+        { name: 'Demencia és elme', count: 4, color: '#6366f1' },
+        { name: 'Cukorbetegség és hormonok', count: 3, color: '#f97316' },
+        { name: 'Agy és idegek', count: 2, color: '#38bdf8' },
+        { name: 'Egyéb okok', count: 3, color: '#64748b' }
+      ]
+    },
+    '30-49': {
+      label: '30–49 év',
+      prevent: 86,
+      items: [
+        { name: 'Daganatos betegségek', count: 26, color: '#0ea5e9' },
+        { name: 'Szív és erek', count: 23, color: '#00d8ff' },
+        { name: 'Balesetek és sérülések', count: 20, color: '#f59e0b' },
+        { name: 'Bél és máj', count: 11, color: '#2dd4bf' },
+        { name: 'Tüdő és légzés', count: 6, color: '#3b82f6' },
+        { name: 'Cukorbetegség és hormonok', count: 4, color: '#f97316' },
+        { name: 'Demencia és elme', count: 3, color: '#6366f1' },
+        { name: 'Agy és idegek', count: 3, color: '#38bdf8' },
+        { name: 'Egyéb okok', count: 4, color: '#64748b' }
+      ]
+    },
+    '50-69': {
+      label: '50–69 év',
+      prevent: 81,
+      items: [
+        { name: 'Daganatos betegségek', count: 36, color: '#0ea5e9' },
+        { name: 'Szív és erek', count: 34, color: '#00d8ff' },
+        { name: 'Bél és máj', count: 9, color: '#2dd4bf' },
+        { name: 'Tüdő és légzés', count: 7, color: '#3b82f6' },
+        { name: 'Balesetek és sérülések', count: 5, color: '#f59e0b' },
+        { name: 'Cukorbetegség és hormonok', count: 4, color: '#f97316' },
+        { name: 'Agy és idegek', count: 2, color: '#38bdf8' },
+        { name: 'Egyéb okok', count: 3, color: '#64748b' }
+      ]
+    },
+    '70+': {
+      label: '70+ év',
+      prevent: 64,
+      items: [
+        { name: 'Szív és erek', count: 55, color: '#00d8ff' },
+        { name: 'Daganatos betegségek', count: 20, color: '#0ea5e9' },
+        { name: 'Tüdő és légzés', count: 6, color: '#3b82f6' },
+        { name: 'Demencia és elme', count: 6, color: '#6366f1' },
+        { name: 'Bél és máj', count: 4, color: '#2dd4bf' },
+        { name: 'Cukorbetegség és hormonok', count: 3, color: '#f97316' },
+        { name: 'Balesetek és sérülések', count: 3, color: '#f59e0b' },
+        { name: 'Egyéb okok', count: 3, color: '#64748b' }
+      ]
+    }
+  };
+
+  // Állapot
+  const state = {
+    answers: { age: 35 },
+    quizCompleted: false,
+    dashGender: 'male',
+    dashAge: 35,
+    slideIndex: 0,
+    activeWhatIf: new Set(),
+    solvedRisks: new Set(),
+    selectedRiskId: 'cardio',
+    pictoAge: 'all',
+    highlightedPictoCat: null,
+    calcBmiCategory: null
+  };
+
+  // Kérdőív renderelése
+  function renderQuestions() {
+    const grid = document.getElementById('questionsGrid');
+    grid.innerHTML = '';
+
+    QUESTIONS.forEach(q => {
+      const card = document.createElement('div');
+      card.id = 'card-' + q.id;
+      card.className = 'q-card' + (q.span2 ? ' span-2' : '');
+
+      let inner = `
+        <div class="q-head">
+          <div>
+            <div class="q-title-wrap">
+              <span class="q-num">${q.number}</span>
+              <h3 class="q-title">${q.title}</h3>
+            </div>
+            <p class="q-sub">${q.subtitle}</p>
+          </div>
+          <span id="chk-${q.id}" class="q-check ${q.type === 'age' ? 'done' : ''}">✓</span>
+        </div>
+      `;
+
+      if (q.type === 'age') {
+        inner += `
+          <div class="age-box">
+            <div class="age-controls">
+              <button type="button" class="age-step" id="ageMinus">−</button>
+              <div class="age-readout">
+                <input type="number" id="ageInput" class="age-input" min="${q.min}" max="${q.max}" value="${state.answers.age}">
+                <span style="color:var(--text-muted); font-weight:600;">év</span>
+              </div>
+              <button type="button" class="age-step" id="agePlus">+</button>
+            </div>
+            <input type="range" id="ageSlider" min="${q.min}" max="${q.max}" value="${state.answers.age}">
+            <div class="range-labels"><span>${q.min} év</span><span>55 év</span><span>${q.max} év</span></div>
+          </div>
+        `;
+      } else {
+        inner += `<div class="choices-grid">`;
+        q.options.forEach((opt, idx) => {
+          inner += `
+            <button type="button" class="choice-btn" data-qid="${q.id}" data-idx="${idx}">
+              <div>
+                <div class="choice-label">${opt.label}</div>
+                ${opt.sub ? `<div class="choice-sub">${opt.sub}</div>` : ''}
+              </div>
+              <span class="radio-ring"><span class="radio-dot"></span></span>
+            </button>
+          `;
+        });
+        inner += `</div>`;
+
+        if (q.hasBmiHelper) {
+          inner += `
+            <div class="bmi-helper">
+              <div class="bmi-helper-title">
+                <span>⚖️ Beépített BMI & súlytöbblet kalkulátor (opcionális)</span>
+                <span style="font-size:0.75rem; color:var(--text-muted);">Automatikusan kijelöli a megfelelő opciót</span>
+              </div>
+              <div class="bmi-inputs">
+                <div class="bmi-field">
+                  <label for="bmiHeight">Magasság (cm)</label>
+                  <input type="number" id="bmiHeight" placeholder="pl. 178" min="120" max="230">
+                </div>
+                <div class="bmi-field">
+                  <label for="bmiWeight">Testsúly (kg)</label>
+                  <input type="number" id="bmiWeight" placeholder="pl. 82" min="35" max="250">
+                </div>
+                <button type="button" class="btn-mini" id="calcBmiBtn">Kiszámolás</button>
+              </div>
+              <div id="bmiResult" class="bmi-result"></div>
+              <div id="bmiWarning" class="bmi-warning"></div>
+            </div>
+          `;
+        }
+      }
+
+      card.innerHTML = inner;
+      grid.appendChild(card);
+    });
+
+    bindQuizEvents();
+    updateProgress();
+  }
+
+  function bindQuizEvents() {
+    document.querySelectorAll('.choice-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const qid = btn.dataset.qid;
+        const idx = parseInt(btn.dataset.idx, 10);
+        selectOption(qid, idx);
+      });
+    });
+
+    const ageSlider = document.getElementById('ageSlider');
+    const ageInput = document.getElementById('ageInput');
+    document.getElementById('ageMinus').addEventListener('click', () => setAge(state.answers.age - 1));
+    document.getElementById('agePlus').addEventListener('click', () => setAge(state.answers.age + 1));
+    ageSlider.addEventListener('input', e => setAge(e.target.value));
+    ageInput.addEventListener('change', e => setAge(e.target.value));
+
+    document.getElementById('calcBmiBtn').addEventListener('click', calculateBmi);
+  }
+
+  function selectOption(qid, idx) {
+    const q = QUESTIONS.find(x => x.id === qid);
+    const opt = q.options[idx];
+    state.answers[qid] = opt;
+
+    if (qid === 'gender') {
+      state.dashGender = opt.value;
+      syncDashGenderUI();
+    }
+
+    const card = document.getElementById('card-' + qid);
+    card.classList.remove('missing');
+    card.querySelectorAll('.choice-btn').forEach((b, i) => {
+      b.classList.toggle('selected', i === idx);
+    });
+    document.getElementById('chk-' + qid).classList.add('done');
+
+    // BMI ellentmondás-figyelő
+    if (qid === 'bmi' && state.calcBmiCategory) {
+      const warn = document.getElementById('bmiWarning');
+      if (opt.value !== state.calcBmiCategory) {
+        warn.textContent = '⚠️ Figyelem: A kiszámolt BMI értéked alapján másik kategória lenne pontosabb. Nyugodtan választhatod ezt is, de érdemes ellenőrizni.';
+        warn.classList.add('show');
+      } else {
+        warn.classList.remove('show');
+      }
+    }
+
+    document.getElementById('errorBanner').classList.remove('show');
+    updateProgress();
+  }
+
+  function setAge(val) {
+    let n = parseInt(val, 10);
+    if (isNaN(n)) return;
+    n = Math.max(14, Math.min(95, n));
+    state.answers.age = n;
+    state.dashAge = n;
+    document.getElementById('ageInput').value = n;
+    document.getElementById('ageSlider').value = n;
+    document.getElementById('dashAgeSlider').value = n;
+    document.getElementById('dashAgeVal').textContent = n + ' év';
+    if (document.getElementById('viewCompare').classList.contains('active')) {
+      updateDashboard();
+    }
+  }
+
+  function calculateBmi() {
+    const h = parseFloat(document.getElementById('bmiHeight').value);
+    const w = parseFloat(document.getElementById('bmiWeight').value);
+    const resEl = document.getElementById('bmiResult');
+    const warnEl = document.getElementById('bmiWarning');
+
+    if (!h || !w || h < 120 || h > 230 || w < 35 || w > 250) {
+      resEl.innerHTML = '<span style="color:#fca5a5;">Kérlek, adj meg valós magasságot (120–230 cm) és testsúlyt (35–250 kg)!</span>';
+      resEl.classList.add('show');
+      return;
+    }
+
+    const hm = h / 100;
+    const bmi = w / (hm * hm);
+    const idealMax = 24.9 * hm * hm;
+    const diff = w - idealMax;
+    let catIdx = 0, catVal = 'ideal', catText = 'Ideális tartomány';
+
+    if (bmi < 18.5) { catIdx = 3; catVal = 'under'; catText = 'Alultápláltság'; }
+    else if (bmi < 25) { catIdx = 0; catVal = 'ideal'; catText = 'Ideális tartomány'; }
+    else if (bmi < 30) { catIdx = 1; catVal = 'over'; catText = 'Enyhe túlsúly'; }
+    else { catIdx = 2; catVal = 'obese'; catText = 'Jelentős túlsúly'; }
+
+    state.calcBmiCategory = catVal;
+    const surplusMsg = diff > 0.5 ? ` · Becsült súlytöbblet: <strong>+${diff.toFixed(1)} kg</strong>` : ' · Nincs súlytöbblet';
+    resEl.innerHTML = `BMI értéked: <strong style="color:var(--bb-cyan);">${bmi.toFixed(1)}</strong> (${catText})${surplusMsg}`;
+    resEl.classList.add('show');
+    warnEl.classList.remove('show');
+
+    selectOption('bmi', catIdx);
+  }
+
+  function updateProgress() {
+    const count = Object.keys(state.answers).length;
+    const total = QUESTIONS.length;
+    document.getElementById('progressPill').textContent = `${count} / ${total}`;
+    document.getElementById('progressFill').style.width = ((count / total) * 100) + '%';
+  }
+
+  // Űrlap beküldés
+  document.getElementById('quizForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const missing = QUESTIONS.filter(q => state.answers[q.id] === undefined);
+    const err = document.getElementById('errorBanner');
+
+    if (missing.length > 0) {
+      err.textContent = `Kérlek, válaszolj még ${missing.length} kérdésre a pontos összehasonlításhoz! (Első hiányzó: ${missing[0].number}. ${missing[0].title})`;
+      err.classList.add('show');
+      const card = document.getElementById('card-' + missing[0].id);
+      card.classList.add('missing');
+      card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      return;
+    }
+
+    err.classList.remove('show');
+    state.quizCompleted = true;
+    state.dashGender = state.answers.gender.value;
+    state.dashAge = state.answers.age;
+    syncDashGenderUI();
+    document.getElementById('dashAgeSlider').value = state.dashAge;
+    document.getElementById('dashAgeVal').textContent = state.dashAge + ' év';
+    switchView('compare');
+  });
+
+  // Nézetváltás
+  window.switchView = function(view) {
+    document.getElementById('viewQuiz').classList.toggle('active', view === 'quiz');
+    document.getElementById('viewCompare').classList.toggle('active', view === 'compare');
+    document.getElementById('tabQuiz').classList.toggle('active', view === 'quiz');
+    document.getElementById('tabCompare').classList.toggle('active', view === 'compare');
+    if (view === 'compare') {
+      updateDashboard();
+    }
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  // Dashboard gyors vezérlők
+  document.getElementById('dashAgeSlider').addEventListener('input', e => {
+    setAge(e.target.value);
+  });
+
+  window.setDashGender = function(g) {
+    state.dashGender = g;
+    syncDashGenderUI();
+    updateDashboard();
+  };
+
+  function syncDashGenderUI() {
+    document.getElementById('dashMaleBtn').classList.toggle('active', state.dashGender === 'male');
+    document.getElementById('dashFemaleBtn').classList.toggle('active', state.dashGender === 'female');
+  }
+
+  // Szigorított, átlátható számítási motor
+  function computeMetrics() {
+    const age = state.dashAge;
+    const gender = state.dashGender;
+    const natBase = BASE_AGE[gender];
+
+    let rawPosTotal = 0;
+    let rawNegTotal = 0;
+    let negCount = 0;
+    const positives = [];
+    const negatives = [];
+    const riskMods = { cardio: 0, cancer: 0, resp: 0, digest: 0, external: 0, mental: 0, endo: 0 };
+
+    if (state.quizCompleted) {
+      QUESTIONS.forEach(q => {
+        if (q.id === 'gender' || q.id === 'age') return;
+        const ans = state.answers[q.id];
+        const d = ans.delta || 0;
+        if (d > 0) {
+          rawPosTotal += d;
+          positives.push({ title: q.title, label: ans.label, delta: d });
+        }
+        if (d < 0) {
+          rawNegTotal += d;
+          if (d <= -1.5) negCount++;
+          negatives.push({ title: q.title, label: ans.label, delta: d });
+        }
+        if (ans.riskMod) {
+          Object.keys(ans.riskMod).forEach(k => { riskMods[k] += ans.riskMod[k]; });
+        }
+      });
+    }
+
+    // Szigorított pozitív plafon (csökkenő hozadék: max ~+9,5 év nyerhető tökéletes életmóddal)
+    const effectivePos = rawPosTotal > 0 ? 10.5 * (1 - Math.exp(-rawPosTotal / 12.0)) : 0;
+
+    // Halmozódási kockázati büntetés (ha 3 vagy több komolyabb mínusz faktor összeadódik)
+    const stackPenalty = negCount >= 3 ? -((negCount - 2) * 0.75) : 0;
+
+    // Negatív faktorok teljes súllyal + halmozódás
+    const effectiveNeg = rawNegTotal + stackPenalty;
+    const lifestyleDelta = effectivePos + effectiveNeg;
+
+    // What-if bónusz (reálisabb mértékű)
+    let whatIfBonus = 0;
+    state.activeWhatIf.forEach(id => {
+      const opt = WHAT_IF_OPTIONS.find(x => x.id === id);
+      if (opt) whatIfBonus += opt.bonus * 0.7;
+    });
+
+    // Megoldott kockázati csoportok bónusza
+    let solvedBonus = 0;
+    state.solvedRisks.forEach(id => {
+      const rg = RISK_GROUPS.find(x => x.id === id);
+      if (rg) solvedBonus += rg.solveYears * 0.75;
+    });
+
+    // Korfüggő feltételes túlélési korrekció (csak 60 év felett, visszafogottan)
+    const condBoost = age > 60 ? (age - 60) * 0.18 : 0;
+    let estimated = natBase + condBoost + lifestyleDelta + whatIfBonus + solvedBonus;
+    estimated = Math.max(age + 2.0, Math.min(98.5, estimated));
+
+    const remaining = Math.max(1.5, estimated - age);
+    const estYear = Math.round(CURRENT_YEAR + remaining);
+    const diffVsNat = estimated - (natBase + condBoost);
+
+    // Éves kockázat (Gompertz-görbe)
+    let annualRisk = 0.045 * Math.exp(0.089 * (age - 20)) * (gender === 'male' ? 1.28 : 0.84);
+    annualRisk = annualRisk * Math.pow(0.94, lifestyleDelta + whatIfBonus);
+    annualRisk = Math.max(0.03, Math.min(40.0, annualRisk));
+
+    // Személyre szabott kockázati csoportok újrasúlyozása
+    let weighted = RISK_GROUPS.map(g => {
+      const solved = state.solvedRisks.has(g.id);
+      const mult = Math.max(0.45, 1 + (riskMods[g.id] || 0));
+      const raw = solved ? 0 : g.basePct * mult;
+      return { ...g, raw, mult, solved };
+    });
+    const sumRaw = weighted.reduce((s, x) => s + x.raw, 0) || 1;
+    weighted = weighted.map(x => ({
+      ...x,
+      pct: x.solved ? 0 : (x.raw / sumRaw) * 100,
+      diffFromNat: x.solved ? -x.basePct : ((x.raw / sumRaw) * 100) - x.basePct
+    })).sort((a, b) => b.pct - a.pct);
+
+    const recoverable = Math.min(14.0, Math.abs(rawNegTotal) * 0.65 + (state.quizCompleted ? 0 : 5.0));
+
+    return {
+      age, gender, natBase, condBoost, estimated, remaining, estYear, diffVsNat,
+      annualRisk, lifestyleDelta, posTotal: effectivePos, negTotal: rawNegTotal,
+      stackPenalty, negCount, simBonus: whatIfBonus + solvedBonus,
+      positives, negatives, weighted, recoverable
+    };
+  }
+
+  // Dashboard teljes frissítése
+  function updateDashboard() {
+    const m = computeMetrics();
+    document.getElementById('incompleteNotice').style.display = state.quizCompleted ? 'none' : 'flex';
+
+    // Carousel frissítés
+    renderCarousel(m);
+
+    // Top 5 sávok
+    const top5El = document.getElementById('top5Container');
+    top5El.innerHTML = m.weighted.slice(0, 5).map((g, i) => {
+      const d = g.diffFromNat;
+      const badgeClass = d <= 0 ? 'badge-good' : 'badge-risk';
+      const badgeTxt = (d <= 0 ? '↓ ' : '↑ +') + Math.abs(d).toFixed(1) + '%';
+      return `
+        <div class="top5-row">
+          <div class="top5-meta">
+            <span class="top5-name">
+              <span style="color:var(--text-dim); font-family:var(--mono); font-size:0.8rem;">${i+1}.</span>
+              <span class="dot-sq" style="background:${g.color};"></span>
+              <span>${g.name}</span>
+            </span>
+            <span class="top5-vals">
+              <strong>${g.pct.toFixed(1)}%</strong>
+              <span class="badge-delta ${badgeClass}">${badgeTxt}</span>
+            </span>
+          </div>
+          <div class="thin-track">
+            <div class="thin-fill" style="width:${Math.min(100, g.pct * 1.6)}%; background:${g.color};"></div>
+          </div>
+        </div>
+      `;
+    }).join('');
+
+    // KPI kártyák
+    document.getElementById('kpiRemaining').textContent = m.remaining.toFixed(1).replace('.', ',') + ' év';
+    document.getElementById('kpiEstYear').textContent = 'Becsült évszám: ' + m.estYear;
+
+    const diffEl = document.getElementById('kpiDiff');
+    const sign = m.diffVsNat > 0.05 ? '+' : '';
+    diffEl.textContent = sign + m.diffVsNat.toFixed(1).replace('.', ',') + ' év';
+    diffEl.style.color = m.diffVsNat >= 0 ? 'var(--good)' : 'var(--risk)';
+    document.getElementById('kpiDiffSub').textContent = `Magyar bázis (${m.gender === 'male' ? 'férfi' : 'nő'}): ${m.natBase.toFixed(1).replace('.', ',')} év`;
+
+    document.getElementById('kpiAnnualRisk').textContent = m.annualRisk.toFixed(2).replace('.', ',') + '%';
+
+    // Átlátható számítási képlet megjelenítése
+    const fEl = document.getElementById('formulaItems');
+    if (fEl) {
+      const chips = [
+        `<div class="f-chip"><small>Magyar bázis</small><strong style="color:#fff;">${(m.natBase + m.condBoost).toFixed(1).replace('.', ',')} év</strong></div>`,
+        `<span class="f-op">+</span>`,
+        `<div class="f-chip"><small>Pozitív szokások</small><strong style="color:var(--good);">+${m.posTotal.toFixed(1).replace('.', ',')} év</strong></div>`,
+        `<span class="f-op">−</span>`,
+        `<div class="f-chip"><small>Kockázati levonás</small><strong style="color:var(--risk);">${Math.abs(m.negTotal).toFixed(1).replace('.', ',')} év</strong></div>`
+      ];
+      if (m.stackPenalty < 0) {
+        chips.push(`<span class="f-op">−</span>`);
+        chips.push(`<div class="f-chip"><small>Halmozódás (${m.negCount} rizikó)</small><strong style="color:var(--danger);">${Math.abs(m.stackPenalty).toFixed(1).replace('.', ',')} év</strong></div>`);
+      }
+      if (m.simBonus > 0.05) {
+        chips.push(`<span class="f-op">+</span>`);
+        chips.push(`<div class="f-chip"><small>Szimulátor</small><strong style="color:var(--bb-cyan);">+${m.simBonus.toFixed(1).replace('.', ',')} év</strong></div>`);
+      }
+      chips.push(`<span class="f-op">=</span>`);
+      chips.push(`<div class="f-chip" style="border-color:var(--bb-cyan);"><small>Becsült életkor</small><strong style="color:var(--bb-cyan);">${m.estimated.toFixed(1).replace('.', ',')} év</strong></div>`);
+      fEl.innerHTML = chips.join('');
+    }
+
+    // What-If gombok
+    const wiEl = document.getElementById('whatIfPills');
+    wiEl.innerHTML = WHAT_IF_OPTIONS.map(opt => {
+      const active = state.activeWhatIf.has(opt.id);
+      return `
+        <button type="button" class="whatif-pill ${active ? 'active' : ''}" onclick="toggleWhatIf('${opt.id}')">
+          <span class="pill-dot"></span>
+          <span>${opt.label}</span>
+          <span style="color:var(--bb-cyan); font-family:var(--mono); font-size:0.78rem;">+${opt.bonus.toFixed(1)} év</span>
+        </button>
+      `;
+    }).join('');
+
+    // Kockázati csoportok lista (sávokkal, kördiagram nélkül)
+    const rlEl = document.getElementById('riskListContainer');
+    rlEl.innerHTML = m.weighted.map(g => {
+      const sel = state.selectedRiskId === g.id;
+      return `
+        <div class="risk-row ${sel ? 'selected' : ''} ${g.solved ? 'solved' : ''}" onclick="selectRiskGroup('${g.id}')">
+          <input type="checkbox" class="risk-chk" ${g.solved ? 'checked' : ''} onclick="event.stopPropagation(); toggleSolveRisk('${g.id}')" title="Megoldás szimulálása">
+          <div class="risk-bar-wrap">
+            <div class="risk-label-line">
+              <span class="dot-sq" style="background:${g.color};"></span>
+              <span>${g.name}</span>
+            </div>
+            <div class="thin-track">
+              <div class="thin-fill" style="width:${Math.min(100, g.pct * 1.8)}%; background:${g.color};"></div>
+            </div>
+          </div>
+          <div class="risk-pct">${g.pct.toFixed(1)}%</div>
+        </div>
+      `;
+    }).join('');
+
+    // Lebontás panel
+    renderBreakdown(m);
+
+    // Személyes mérleg
+    const balWrap = document.getElementById('personalBalanceWrap');
+    if (state.quizCompleted) {
+      balWrap.style.display = 'grid';
+      document.getElementById('posBadge').textContent = '+' + m.posTotal.toFixed(1).replace('.', ',') + ' év';
+      document.getElementById('negBadge').textContent = m.negTotal.toFixed(1).replace('.', ',') + ' év';
+
+      document.getElementById('posList').innerHTML = m.positives.length
+        ? m.positives.map(x => `<li class="bal-item"><div><strong>${x.title}</strong><br><small style="color:var(--text-muted);">${x.label}</small></div><strong style="color:var(--good); font-family:var(--mono);">+${x.delta} év</strong></li>`).join('')
+        : '<li class="bal-item" style="color:var(--text-muted);">Még nincs kiemelt pozitív szokás.</li>';
+
+      document.getElementById('negList').innerHTML = m.negatives.length
+        ? m.negatives.map(x => `<li class="bal-item"><div><strong>${x.title}</strong><br><small style="color:var(--text-muted);">${x.label}</small></div><strong style="color:var(--risk); font-family:var(--mono);">${x.delta} év</strong></li>`).join('')
+        : '<li class="bal-item" style="color:var(--good);">Remek! Egyetlen negatív tényezőt sem jelöltél meg.</li>';
+    } else {
+      balWrap.style.display = 'none';
+    }
+  }
+
+  function renderCarousel(m) {
+    const slides = [
+      {
+        kicker: state.quizCompleted ? 'BECSÜLT VÁRHATÓ ÉLETTARTAMOD' : 'ORSZÁGOS MAGYAR ALAPÉLETTARTAM',
+        big: m.estimated.toFixed(1).replace('.', ',') + ' év',
+        desc: `Magyarországi átlag (2024): 76,7 év (férfiak 73,3 · nők 80,0 év). A te jelenlegi korod: ${m.age} év.`
+      },
+      {
+        kicker: 'VISSZANYERHETŐ ÉLETÉV-POTENCIÁL',
+        big: '+' + m.recoverable.toFixed(1).replace('.', ',') + ' év',
+        desc: 'Ennyi plusz évet nyerhetsz még életmódbeli változtatásokkal (mozgás, táplálkozás, stresszcsökkentés, füstmentesség).'
+      },
+      {
+        kicker: 'HÁTRALÉVŐ ÉVEK ÉS CÉLÉVSZÁM',
+        big: m.estYear.toString(),
+        desc: `Jelenlegi becslés szerint kb. ${m.remaining.toFixed(1).replace('.', ',')} aktív év áll előtted ${CURRENT_YEAR}-tól számolva.`
+      }
+    ];
+    const s = slides[state.slideIndex];
+    document.getElementById('carKicker').textContent = s.kicker;
+    document.getElementById('carBig').textContent = s.big;
+    document.getElementById('carDesc').textContent = s.desc;
+    document.querySelectorAll('.car-dot').forEach((d, i) => d.classList.toggle('active', i === state.slideIndex));
+  }
+
+  window.moveSlide = function(dir) {
+    state.slideIndex = (state.slideIndex + dir + 3) % 3;
+    updateDashboard();
+  };
+  window.setSlide = function(i) {
+    state.slideIndex = i;
+    updateDashboard();
+  };
+
+  window.toggleWhatIf = function(id) {
+    if (state.activeWhatIf.has(id)) state.activeWhatIf.delete(id);
+    else state.activeWhatIf.add(id);
+    updateDashboard();
+  };
+  window.resetWhatIf = function() {
+    state.activeWhatIf.clear();
+    state.solvedRisks.clear();
+    updateDashboard();
+  };
+
+  window.toggleSolveRisk = function(id) {
+    if (state.solvedRisks.has(id)) state.solvedRisks.delete(id);
+    else state.solvedRisks.add(id);
+    updateDashboard();
+  };
+  window.selectRiskGroup = function(id) {
+    state.selectedRiskId = id;
+    updateDashboard();
+  };
+
+  function renderBreakdown(m) {
+    const g = m.weighted.find(x => x.id === state.selectedRiskId) || m.weighted[0];
+    const box = document.getElementById('breakdownBox');
+    document.getElementById('bdBadge').textContent = g.solved ? 'Megoldva (szimulált)' : 'Aktív profil';
+    box.innerHTML = `
+      <div class="bd-title">
+        <span class="dot-sq" style="background:${g.color}; width:14px; height:14px;"></span>
+        <span>${g.name}</span>
+      </div>
+      <div class="bd-stat-grid">
+        <div class="bd-stat">
+          <small>Személyes becsült arány</small>
+          <strong>${g.pct.toFixed(1)}%</strong>
+        </div>
+        <div class="bd-stat">
+          <small>Országos magyar átlag</small>
+          <strong>${g.basePct.toFixed(1)}%</strong>
+        </div>
+      </div>
+      <p class="bd-desc">${g.desc}</p>
+      <div class="bd-tip">
+        <strong style="color:var(--bb-cyan); display:block; margin-bottom:4px;">Bluebearry javaslat:</strong>
+        ${g.tip}
+      </div>
+    `;
+  }
+
+  // 10x10 piktogram renderelése
+  function renderPictogram() {
+    const data = PICTO_DATA[state.pictoAge];
+    document.getElementById('pictoAgeLabel').textContent = data.label;
+    document.getElementById('preventScoreText').textContent = data.prevent + ' / 100';
+
+    // Megelőzhetőségi pöttyök
+    const pdots = document.getElementById('preventDots');
+    pdots.innerHTML = '';
+    for (let i = 0; i < 100; i++) {
+      const d = document.createElement('span');
+      d.className = 'p-dot' + (i < data.prevent ? ' lit' : '');
+      pdots.appendChild(d);
+    }
+
+    // 100 kis emberke
+    const grid = document.getElementById('peopleGrid');
+    grid.innerHTML = '';
+    const flat = [];
+    data.items.forEach(item => {
+      for (let i = 0; i < item.count; i++) flat.push(item);
+    });
+
+    flat.slice(0, 100).forEach(item => {
+      const dim = state.highlightedPictoCat && state.highlightedPictoCat !== item.name;
+      const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+      svg.setAttribute('viewBox', '0 0 24 24');
+      svg.setAttribute('class', 'person-svg' + (dim ? ' dim' : ''));
+      svg.innerHTML = `<circle cx="12" cy="7" r="4" fill="${item.color}"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8" fill="${item.color}"/>`;
+      svg.addEventListener('click', () => {
+        state.highlightedPictoCat = (state.highlightedPictoCat === item.name) ? null : item.name;
+        renderPictogram();
+      });
+      grid.appendChild(svg);
+    });
+
+    // Jelmagyarázat
+    const leg = document.getElementById('pictoLegend');
+    leg.innerHTML = data.items.map(item => {
+      const act = state.highlightedPictoCat === item.name;
+      return `
+        <div class="pleg-row ${act ? 'active' : ''}" onclick="togglePictoHighlight('${item.name}')">
+          <div class="pleg-left">
+            <span class="dot-sq" style="background:${item.color};"></span>
+            <span>${item.name}</span>
+          </div>
+          <span class="pleg-count" style="color:${item.color};">${item.count}</span>
+        </div>
+      `;
+    }).join('');
+  }
+
+  window.setPictoAge = function(key, btn) {
+    state.pictoAge = key;
+    state.highlightedPictoCat = null;
+    document.querySelectorAll('.age-pill').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    renderPictogram();
+  };
+
+  window.togglePictoHighlight = function(name) {
+    state.highlightedPictoCat = (state.highlightedPictoCat === name) ? null : name;
+    renderPictogram();
+  };
+
+  // Életszimulátor animáció
+  let simTimer = null;
+  window.runLifeSimulation = function() {
+    const m = computeMetrics();
+    const box = document.getElementById('simBarBox');
+    const fill = document.getElementById('simFill');
+    const counter = document.getElementById('simAgeCounter');
+    const status = document.getElementById('simStatusText');
+
+    box.classList.add('show');
+    if (simTimer) clearInterval(simTimer);
+
+    let cur = m.age;
+    const target = m.estimated;
+    status.textContent = 'Életút szimuláció futtatása...';
+
+    simTimer = setInterval(() => {
+      cur += 0.6;
+      if (cur >= target) {
+        cur = target;
+        clearInterval(simTimer);
+        status.textContent = `Szimuláció kész • Becsült cél: ${target.toFixed(1).replace('.', ',')} év (${m.estYear})`;
+      }
+      const pct = Math.min(100, ((cur - m.age) / Math.max(1, target - m.age)) * 100);
+      fill.style.width = pct + '%';
+      counter.textContent = cur.toFixed(1).replace('.', ',') + ' év';
+    }, 35);
+  };
+
+  // Letölthető PNG Életkártya (Bluebearry logóval és kék dizájnnal)
+  window.downloadLifeCard = function() {
+    const m = computeMetrics();
+    const canvas = document.createElement('canvas');
+    canvas.width = 900;
+    canvas.height = 1120;
+    const ctx = canvas.getContext('2d');
+
+    // Háttér
+    const bgGrad = ctx.createLinearGradient(0, 0, 900, 1120);
+    bgGrad.addColorStop(0, '#050b16');
+    bgGrad.addColorStop(1, '#0c1b36');
+    ctx.fillStyle = bgGrad;
+    ctx.fillRect(0, 0, 900, 1120);
+
+    // Felső kék csík
+    const topGrad = ctx.createLinearGradient(0, 0, 900, 0);
+    topGrad.addColorStop(0, '#00e0ff');
+    topGrad.addColorStop(1, '#1d5cff');
+    ctx.fillStyle = topGrad;
+    ctx.fillRect(0, 0, 900, 10);
+
+    const drawRest = (logoImg) => {
+      if (logoImg) {
+        ctx.drawImage(logoImg, 60, 52, 74, 74);
+      }
+      ctx.fillStyle = '#00d8ff';
+      ctx.font = 'bold 28px Arial, sans-serif';
+      ctx.fillText('BLUEBEARRY', 152, 84);
+      ctx.fillStyle = '#94a3b8';
+      ctx.font = '600 20px Arial, sans-serif';
+      ctx.fillText('MEDDIG ÉLHETSZ? • ÉLETKÁRTYA', 152, 114);
+
+      ctx.fillStyle = '#64748b';
+      ctx.font = 'bold 18px monospace';
+      ctx.fillText(`MAGYARORSZÁG · ${m.gender === 'male' ? 'FÉRFI' : 'NŐ'} · JELENLEGI KOR: ${m.age} ÉV`, 60, 185);
+
+      // Fő kártya
+      ctx.fillStyle = '#0e1a30';
+      ctx.strokeStyle = '#1b3158';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.roundRect(60, 215, 780, 250, 24);
+      ctx.fill();
+      ctx.stroke();
+
+      ctx.fillStyle = '#38bdf8';
+      ctx.font = 'bold 18px Arial, sans-serif';
+      ctx.fillText('BECSÜLT VÁRHATÓ ÉLETTARTAMOD', 100, 268);
+
+      ctx.fillStyle = '#ffffff';
+      ctx.font = '900 96px monospace';
+      ctx.fillText('~' + m.estimated.toFixed(1).replace('.', ',') + ' év', 100, 372);
+
+      ctx.fillStyle = '#10b981';
+      ctx.font = 'bold 26px Arial, sans-serif';
+      ctx.fillText(`Hátralévő idő: ~${m.remaining.toFixed(1).replace('.', ',')} év (becsült év: ${m.estYear})`, 100, 425);
+
+      // Országos összevetés sáv
+      ctx.fillStyle = '#0e1a30';
+      ctx.beginPath();
+      ctx.roundRect(60, 495, 780, 95, 20);
+      ctx.fill();
+      ctx.stroke();
+
+      ctx.fillStyle = '#94a3b8';
+      ctx.font = '600 20px Arial, sans-serif';
+      ctx.fillText('Különbség az országos magyar átlaghoz képest:', 100, 550);
+      ctx.fillStyle = m.diffVsNat >= 0 ? '#10b981' : '#f97316';
+      ctx.font = 'bold 30px monospace';
+      const sign = m.diffVsNat > 0 ? '+' : '';
+      ctx.fillText(`${sign}${m.diffVsNat.toFixed(1).replace('.', ',')} év`, 640, 552);
+
+      // Top 5 kockázati csoport
+      ctx.fillStyle = '#38bdf8';
+      ctx.font = 'bold 18px Arial, sans-serif';
+      ctx.fillText('TOP 5 KOCKÁZATI CSOPORT A PROFILODBAN', 60, 645);
+
+      m.weighted.slice(0, 5).forEach((g, idx) => {
+        const y = 675 + idx * 72;
+        ctx.fillStyle = '#0e1a30';
+        ctx.beginPath();
+        ctx.roundRect(60, y, 780, 56, 14);
+        ctx.fill();
+        ctx.stroke();
+
+        ctx.fillStyle = g.color;
+        ctx.fillRect(76, y + 18, 12, 20);
+
+        ctx.fillStyle = '#f1f5f9';
+        ctx.font = '600 22px Arial, sans-serif';
+        ctx.fillText(`${idx + 1}. ${g.name}`, 104, y + 36);
+
+        ctx.fillStyle = '#00d8ff';
+        ctx.font = 'bold 22px monospace';
+        ctx.fillText(g.pct.toFixed(1) + '%', 740, y + 36);
+      });
+
+      ctx.fillStyle = '#64748b';
+      ctx.font = '600 17px Arial, sans-serif';
+      ctx.fillText('Bluebearry Creative Studio • Meddig élhetsz? • 2026 (nem orvosi diagnózis)', 115, 1075);
+
+      const link = document.createElement('a');
+      link.download = `bluebearry_meddig_elhetsz_${m.age}ev.png`;
+      link.href = canvas.toDataURL('image/png');
+      link.click();
+    };
+
+    const img = new Image();
+    img.onload = () => drawRest(img);
+    img.onerror = () => drawRest(null);
+    img.src = LOGO_SRC;
+  };
+
+  // FAQ kapcsoló
+  window.toggleFaq = function(btn) {
+    const item = btn.parentElement;
+    const isOpen = item.classList.toggle('open');
+    btn.querySelector('.ico').textContent = isOpen ? '−' : '+';
+  };
+
+  // Inicializálás
+  renderQuestions();
+  renderPictogram();
+  updateDashboard();
+})();
+</script>
+</body>
+</html>
